@@ -42,7 +42,7 @@ public class GameOverPanelControl : MonoBehaviour
 
     public void OnNextButtonPressed()
     {
-        FindObjectOfType<AdManager>().ShowAdmobInterstitial();
+        // FindObjectOfType<AdManager>().ShowAdmobInterstitial();
         LevelLoader.Instance.LoadLevel();
     }
 
